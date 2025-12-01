@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Productos desde API Externa</title>
+</head>
+<body>
+
+<h2 style="text-align:center;">Productos Consumidos desde API con JWT</h2>
+
+<table border="1" width="70%" style="margin:auto; border-collapse: collapse;">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Precio</th>
+    </tr>
+    </thead>
+
+    <tbody>
+        <tr th:each="p : ${productos}">
+            <td th:text="${p.id}"></td>
+            <td th:text="${p.nombre}"></td>
+            <td th:text="${p.precio}"></td>
+        </tr>
+    </tbody>
+</table>
+
+</body>
+</html>
